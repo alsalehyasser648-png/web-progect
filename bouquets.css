@@ -1,0 +1,211 @@
+/* ==========================================================
+   bouquets.css  —  ستايل صفحة Flower Bouquets
+   هذا الملف منفصل عن index.CSS ويستخدم نفس المتغيرات (الألوان)
+   لذلك لازم يكون index.CSS محمّل قبله في الصفحة.
+   كل الكلاسات تبدأ بـ bq- حتى ما تتعارض مع ستايل الصفحة الرئيسية.
+   ========================================================== */
+
+/* ---------- عنوان القسم ---------- */
+.bq-heading {
+    text-align: center;
+    margin: 30px 0 5px;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: var(--secondary-color);
+}
+.bq-sub {
+    text-align: center;
+    margin: 0 15px 10px;
+    color: var(--secondary-color);
+}
+
+/* ---------- الشبكة اللي تحمل الكروت ---------- */
+.bq-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ==========================================================
+   النمط 1: نفس كروت الورد (بيج + إطار أخضر غامق)
+   ========================================================== */
+.bq-card {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    background-color: #eacc90;
+    border: 2px solid #26352B;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s, background-color 0.3s, border-color 0.3s;
+}
+.bq-card:hover {
+    transform: translateY(-6px);
+    background-color: rgb(255, 207, 144);
+    border-color: #4B0F1F;
+}
+.bq-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+.bq-body {
+    padding: 20px;
+    flex: 1;                 /* يخلي الزر دايماً تحت */
+    display: flex;
+    flex-direction: column;
+}
+.bq-body h3 {
+    color: #354B3E;
+    margin: 0 0 10px;
+    font-family: 'Playfair Display', serif;
+}
+.bq-body p {
+    margin: 0 0 6px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.bq-price {
+    font-weight: bold;
+    font-size: 20px;
+    color: var(--secondary-color);
+    margin-top: auto;        /* يدفع السعر والزر للأسفل */
+    padding-top: 12px;
+}
+
+/* ---------- الزر (بديل button العام لأنه في index.CSS مضبوط بشكل ثاني) ---------- */
+.bq-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 12px;
+    padding: 10px 14px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 2px solid var(--text-color-2);
+    background-color: var(--background-color);
+    color: var(--primary-color);
+    transition: color 0.3s, transform 0.2s;
+}
+.bq-btn:hover {
+    color: var(--text-color-2);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   النمط 2: كروت داكنة (نفس شكل مربعات Why flowers important)
+   ========================================================== */
+.bq-card-dark {
+    position: relative;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-color);
+    color: var(--text-color-1);
+    border: 3px solid var(--text-color-2);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, color 0.3s;
+}
+.bq-card-dark:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+.bq-card-dark img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+.bq-card-dark .bq-body h3 {
+    color: var(--text-color-2);
+}
+.bq-card-dark .bq-price {
+    color: var(--text-color-1);
+}
+.bq-card-dark .bq-btn {
+    background-color: var(--text-color-2);
+    color: var(--secondary-color);
+    border-color: var(--text-color-2);
+    font-weight: bold;
+}
+.bq-card-dark .bq-btn:hover {
+    background-color: var(--text-color);
+    color: var(--secondary-color);
+}
+
+/* شارة صغيرة فوق الصورة (Best seller / New) */
+.bq-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: var(--secondary-color);
+    color: var(--text-color-1);
+    border: 2px solid var(--text-color-2);
+    padding: 4px 12px;
+    font-size: 14px;
+    border-top-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+/* ==========================================================
+   النمط 3: كرت عريض (صورة جنب النص) للباقة المميزة
+   ========================================================== */
+.bq-featured {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 20px auto;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)),
+                      url("background.jpg");
+    background-size: cover;
+    color: var(--text-color-1);
+    border: 2px solid var(--text-color-2);
+    border-radius: 19px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(241, 239, 239, 0.2);
+}
+.bq-featured img {
+    flex: 1 1 320px;
+    min-width: 0;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+.bq-featured .bq-text {
+    flex: 1 1 320px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.bq-featured h3 {
+    margin: 0 0 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: var(--text-color-2);
+}
+.bq-featured p {
+    margin: 0 0 10px;
+    line-height: 1.6;
+}
+.bq-featured .bq-price {
+    color: var(--text-color-1);
+    margin-top: 5px;
+}
+.bq-featured .bq-btn {
+    max-width: 240px;
+}
+
+/* ---------- شاشات صغيرة ---------- */
+@media (max-width: 600px) {
+    .bq-card, .bq-card-dark { width: 100%; max-width: 340px; }
+    .bq-featured img { height: 240px; }
+}

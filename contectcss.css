@@ -1,0 +1,110 @@
+
+* {
+    box-sizing: border-box;
+}
+:root {
+    --primary-color: #B78793;
+    --secondary-color: #4B0F1F;
+    --background-color: #4c1010;
+    --text-color: #F7EFEF;
+    --text-color-1: #e7cbb8;
+    --text-color-2: #f29494;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to right, var(--primary-color), var(--text-color));
+    color: var(--background-color);
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-container {
+    width: 90%;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.contact-container h1 {
+    color: var(--background-color);
+    font-size: 40px;
+}
+
+.description {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.team-card {
+    width: 280px;
+    padding: 25px;
+
+    background-color: var(--text-color-1);
+    color: #4B0F1F;
+
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+ border: 2px solid var(--background-color);
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-card h2 {
+    color: #4B0F1F;
+    font-size: 28px;
+    border-bottom: 2px solid #B78793;
+    padding-bottom: 12px;
+}
+
+.contact-info {
+    margin: 25px 0;
+}
+
+.contact-info h3 {
+    color: #B78793;
+    font-size: 18px;
+}
+
+.contact-info a {
+    color: #4B0F1F;
+    text-decoration: none;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.contact-info a:hover {
+    color: #f29494;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 25px;
+
+    background-color:var(--background-color);
+    color: white;
+
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    background-color: #f29494;
+    color: var(--secondary-color);
+}

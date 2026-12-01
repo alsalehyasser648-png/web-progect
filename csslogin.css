@@ -1,0 +1,193 @@
+* {
+    box-sizing: border-box;
+}
+:root {
+    --primary-color: #B78793;
+    --secondary-color: #4B0F1F;
+    --background-color: #4c1010;
+    --text-color: #F7EFEF;
+    --text-color-1: #fffcfa;
+    --text-color-2: #f29494;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to left, var(--primary-color), var(--text-color));
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+.back-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+border: 2px solid var(--background-color) ;
+    padding: 10px 16px;
+    border-top-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background-color: var(--text-color-1);
+    color: var(--background-color);
+    transform: translateY(-2px);
+}
+
+.register-card {
+    width: 100%;
+    max-width: 480px;
+    color:var(--text-color-1) ;
+     background: linear-gradient(to right, var(--primary-color), var(--text-color));
+    padding: 40px;
+
+    border: 2px solid #7e5e31;
+    border-radius: 22px;
+
+    box-shadow: 0 15px 40px rgba(53, 75, 62, 0.10);
+
+    transition: 0.4s;
+}
+
+/* Focus on the entire card */
+
+.register-card:focus-within {
+    border-color: #354B3E;
+    box-shadow: 0 15px 45px rgba(53, 75, 62, 0.18);
+}
+
+
+.brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.brand h1 {
+    color:var(--background-color);
+    letter-spacing: 5px;
+    margin-bottom: 8px;
+}
+
+.brand p {
+    color: #d5180e;
+    font-style: italic;
+}
+
+
+
+.register-card h2 {
+    text-align: center;
+    color: #5a4a1e;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #010b25;
+    margin-bottom: 30px;
+}
+
+
+
+.field {
+    margin-bottom: 20px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 8px;
+    color:var(--background-color);
+    font-weight: bold;
+}
+
+.field input {
+    width: 100%;
+    padding: 14px;
+
+    border: 2px solid #a46b1a;
+    border-radius: 10px;
+
+    background-color:var(--text-color);
+
+    outline: none;
+    transition: 0.3s;
+}
+
+
+
+.field input:focus {
+    border-color: #D9A6A3;
+    background-color: white;
+
+    box-shadow: 0 0 0 3px rgba(217, 166, 163, 0.20);
+}
+
+
+button {
+    width: 100%;
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: #354B3E;
+    color: rgb(238, 218, 218);
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #26352B;
+    transform: translateY(-2px);
+}
+
+
+.footer-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #777;
+}
+
+.footer-text a {
+    color: #354B3E;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer-text a:hover {
+    color: #D9A6A3;
+}
+
+
+
+@media (max-width: 500px) {
+
+    .register-card {
+        padding: 25px 20px;
+    }
+
+}
+html {
+    scroll-behavior: smooth;
+}
